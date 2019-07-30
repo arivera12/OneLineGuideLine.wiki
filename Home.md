@@ -22,9 +22,11 @@ This repository should be used as a guide line for developers, business analyst 
     - Services Structure
     - Audit
     - Session Management
+    - Http Request and Response
   - Frontend Development
     - Responsive Design
-    - Mobile And Tablet/Desktop
-    - UI/UX Best components for users case
+    - Multi language Content
+    - Mobile And Tablet/Desktop Views
+    - UI/UX Best components for use of case
     - SPA
     - WebAssembly
