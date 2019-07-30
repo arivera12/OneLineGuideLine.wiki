@@ -14,19 +14,21 @@ This repository should be used as a guide line for developers, business analyst 
     - Public and Private
     - Roles
   - Application Tables Design
-- Software Arquitecture Design
-  - Backend Development
+- Software Architecture Design
+  - Back-end Development
     - Database Design
     - API Structure
     - Repository Structure
     - Services Structure
     - Audit
     - Session Management
-    - Http Request and Response
-  - Frontend Development
+    - HTTP Request and Response
+  - Front-end Development
+    - Single Page Application Architecture
+    - Application State Management
+    - Roles Management
     - Responsive Design
-    - Multi language Content
-    - Mobile And Tablet/Desktop Views
+    - Multi language Management
+    - Mobile And Tablet/Desktop Management
     - UI/UX Best components for use of case
-    - SPA
-    - WebAssembly
+    - Web Assembly
