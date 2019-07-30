@@ -15,14 +15,14 @@ This repository should be used as a guide line for developers, business analyst 
     - Roles
   - Application Tables Design
 - Software Arquitecture Design
-  - Backend
+  - Backend Development
     - Database Design
     - API Structure
     - Repository Structure
     - Services Structure
     - Audit
     - Session Management
-  - Frontend
+  - Frontend Development
     - Responsive Design
     - Mobile And Tablet/Desktop
     - UI/UX Best components for users case
