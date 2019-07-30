@@ -26,4 +26,5 @@ This repository should be used as a guide line for developers, business analyst 
     - Responsive Design
     - Mobile And Tablet/Desktop
     - UI/UX Best components for users case
-    - SPA and WebAssembly
+    - SPA
+    - WebAssembly
