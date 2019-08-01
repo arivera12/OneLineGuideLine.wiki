@@ -1,4 +1,4 @@
-### This is the key and most important part of the project, the customer requirements.
+### This is the key part of the project, the customer requirements.
 
 * How we should get the customer requirements and how important is this?
 * Is there any form we can use to get the customer requirements?
