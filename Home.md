@@ -32,3 +32,5 @@ This repository should be used as a guide line for developers, business analyst 
     - Mobile And Tablet/Desktop Management
     - UI/UX Best components for use of case
     - Web Assembly
+
+# [Start](https://github.com/arivera12/OneLineGuideLine/wiki/Customer-Requirements)
