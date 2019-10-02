@@ -13,7 +13,7 @@ The customer requirements are the details of what your customer needs you to dev
 
 Getting the customer requirements we got to be very detailed in every aspect as much as possible. 
 
-Why? 
+Why this is so important? 
 
 Here are some reasons:
 
@@ -42,10 +42,49 @@ There are few guidelines over the internet but I will provide my own one based o
 
 In some near future I have plans to develop one but not for now.
 
+Even if there is no standard yet for getting the customer requirements there are few patterns you may find on every app development.
 
+Questions you can ask to your customer can be like this ones:
+* Any physical or digital forms?
+* Which are the form fields and their datatypes?
+* What should be displayed on tables and which actions should be available for every record?
+* How data is related or should be related?
+* Which are the roles that should be defined and used in the application?
+* Which roles is applied to which pages and/or have access to the action/s?
+
+If you are working on revamp of an existing application things may go more easier but be careful to not limit your self to just copy and paste the same functionalities of this old app. 
+
+There are always bad designs on every system and margins of improvements in terms of database entities relationships and user interface controllers/components.
+
+If you see anything that can be improved talk with your customer about this improvements before starting the revamp process.
 
 ### What happens if I don't get all the customer requirements very detailed?
+Not getting all the customer requirements very detailed can (don't want to say always cause every case is different) will lead on bad design in terms of entities relationship, API, UI/UX, etc.
+
+Best case is that your customer only missed one or two fields of an existing form and or table that needs to added to the form and table, that should not be big deal.
+
+Worst case is when we need to develop an extra/s entity/ies for being used as a reference/s list/s for a dropdown/s or for store relationship between two or more entities or something else related.
+
+In my personal experience customers always forget details. ALWAYS! Even more if you are working with non-technical customers.
+
+Its very important that you gather all the requirements very detailed to prevent doing extra refactoring or redesign of the final product.
+
+Also don't let your customer take advantage of your work, know if it's intentionally or not. 
+
+There are case when giving the extra mile is worth, but sometimes it doesn't. 
+
+Even more if you are a freelancer who is starting to gain reputation you must give that extra mile.
+
+Believe me most of the time is worth to give that extra missing feature to the customer.
+
+But don't let this happen very often cause it really sucks even if intentionally or not.
+
+Once you have your own reputation thing changes cause you can charge for this, but when working as a freelancer its a very hard topic to talk with your customer.
+
+If you can still charge your customer for this, do it always! 
+
 ### How are this requirements divided into work or tasks?
-### How to have a effective talking with non-technical customers.
+
+### How to have a effective talking with non-technical customers?
 ### Things that should be done.
 ### Things that should not be done.
