@@ -84,6 +84,17 @@ Once you have your own reputation thing changes cause you can charge for this, b
 If you can still charge your customer for this, do it always! 
 
 ### How are this requirements divided into work or tasks?
+This is a huge topic when can even make a huge book just regarding about this question.
+
+Even if we are talking about software development requirements, all projects no matter which type is we need requirements.
+
+But let's just focus on software development requirements on this article.
+
+Every requirements depending on how big it is, it may be divided in phases. 
+
+Those phases in tasks with general or specific specifications and details.
+
+And sub tasks with specific specifications and details.
 
 ### How to have a effective talking with non-technical customers?
 ### Things that should be done.
