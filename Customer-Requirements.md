@@ -1,4 +1,4 @@
-### This is the key part of the project, the customer requirements.
+## This is the key part of the project, the customer requirements.
 
 * What are the customer requirements and how important is this?
 * Is there any form we can use to get the customer requirements?
@@ -8,7 +8,7 @@
 * Things that should be done.
 * Things that should not be done.
 
-### What are the customer requirements and how important is this?
+## What are the customer requirements and how important is this?
 The customer requirements are the details of what your customer needs you to develop for him. 
 
 Getting the customer requirements we got to be very detailed in every aspect as much as possible. 
@@ -35,7 +35,7 @@ No contract signed, don't do any work.
 
 If something is missing or forgotten by your customer it should be considered out of the scope of the initial requirements and estimated development time and should be charged as an extra requirement.
 
-### Is there any form we can use to get the customer requirements?
+## Is there any form we can use to get the customer requirements?
 At the moment there is no standard or generic form to get the customer requirements. 
 
 There are few guidelines over the internet but I will provide my own one based on my experience
@@ -58,7 +58,7 @@ There are always bad designs on every system and margins of improvements in term
 
 If you see anything that can be improved talk with your customer about this improvements before starting the revamp process.
 
-### What happens if I don't get all the customer requirements very detailed?
+## What happens if I don't get all the customer requirements very detailed?
 Not getting all the customer requirements very detailed can (don't want to say always cause every case is different) will lead on bad design in terms of entities relationship, API, UI/UX, etc.
 
 Best case is that your customer only missed one or two fields of an existing form and or table that needs to added to the form and table, that should not be big deal.
@@ -83,7 +83,7 @@ Once you have your own reputation thing changes cause you can charge for this, b
 
 If you can still charge your customer for this, do it always! 
 
-### How are this requirements divided into work or tasks?
+## How are this requirements divided into work or tasks?
 This is a huge topic when can even make a huge book just regarding about this question.
 
 Even if we are talking about software development requirements, all projects no matter which type is we need requirements.
@@ -96,6 +96,6 @@ Those phases in tasks with general or specific specifications and details.
 
 And sub tasks with specific specifications and details.
 
-### How to have a effective talking with non-technical customers?
-### Things that should be done.
-### Things that should not be done.
+## How to have a effective talking with non-technical customers?
+## Things that should be done.
+## Things that should not be done.
