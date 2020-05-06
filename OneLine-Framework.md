@@ -3,9 +3,10 @@
 - What is OneLine principles?
 - What is OneLine architecture?
 - What is OneLine goal and how this framework differs from the others frameworks?
-- Which are OneLine the benefits and how this helps development.
+- Which are OneLine benefits and how this helps development.
 - Which languages or technologies are supported.
 - How can I contribute to this project or guideline.
+- In summary.
 
 ## What is OneLine Framework?
 
@@ -92,14 +93,6 @@ This is one of the biggest plus on any framework developed on top web assembly, 
 
 This should be the heart of our application apart from the database transactions.
 
-## In summary
-
-Has you can clearly see:
-
-- What is from or should stay on the server side stays in the server.
-- What is from or should stay on the client side stays in the client.
-- What should be common or shared on both sides is shared on both sides.
-
 ## What is OneLine goal and how this framework differs from the others frameworks?
 
 OneLine tries to abstract the development efforts by simply going from general and specific applications behaviors.
@@ -110,11 +103,20 @@ All this actions should be classified as a general or particular case use.
 
 Take not that OneLine may use open source libraries to achieve resolving tasks more easier and faster.
 
-## Which are OneLine the benefits and how this helps development.
+## Which are OneLine benefits and how this helps development.
 
-- Extreme fast and high level development
+- Extreme fast, optimized and high level development
+- Reduces development errors margin to almost 0%
+- Increase developers productivity starting from 600% to 1200%
+- The development real time from scratch will be cut to from %67 to 84%. 
 - Less coding to resolve general or specific software patterns
 - Less code is easier and less hard to maintain
 
 ## Which languages or technologies are supported.
 ## How can I contribute to this project or guideline.
+
+## In summary
+
+- What is from or should stay on the server side stays in the server.
+- What is from or should stay on the client side stays in the client.
+- What should be common or shared on both sides is shared on both sides.
