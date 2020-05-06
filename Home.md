@@ -1,11 +1,6 @@
 # Table of Content
 - [OneLine Framework](https://github.com/arivera12/OneLineGuideLine/wiki/OneLine-Framework)
-- Gathering Customer Requirements
-  - Defining User Roles and Permissions
-  - Gathering Application Modules / Customer Requirements
-    - Collect Data Per Module
-    - Access Roles
-    - Business Logic / UI Logic by user roles
+- [Gathering Customer Requirements](https://github.com/arivera12/OneLineGuideLine/wiki/Gathering-Customer-Requirements)
 - Database Design using SQL
   - Users Account Management
     - Public and Private
