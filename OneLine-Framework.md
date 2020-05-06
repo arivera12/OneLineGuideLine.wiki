@@ -51,15 +51,15 @@ Now believe me, if you are developing without any principles/standards/definitio
 
 It took 10 years to realize than I were developing the wrong way since I started.
 
-There are even developers that never realize this never.
+There are even developers that never realize this.
 
 ## What is OneLine architecture?
 
-Well this is a hard question to maintain this answer and over time.
+Well this is a hard question to maintain this answer over time.
 
 Technology changes so drastically over the time that seems hard to be updated to what is new on development world.
 
-OneLine uses a Redefined way to work and develop on top on web API and SPA (Single Page Application) architectures.
+OneLine uses a Redefined way to work and develop on top on web API (Application Programming Interface) and SPA (Single Page Application) architectures.
 
 ### Client Side
 
