@@ -1,0 +1,9 @@
+- Insert and Update operations should/must have the following methods:
+  - Create
+  - CreateValidated
+  - CreateAudited
+  - CreateValidatedAudited
+  - Update
+  - UpdateValidated
+  - UpdateAudited
+  - UpdateValidatedAudited
