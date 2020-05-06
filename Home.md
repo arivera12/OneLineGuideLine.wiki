@@ -1,36 +1,37 @@
-# Welcome to the OneLine GuideLine wiki!
-
-This repository should be used as a guide line for developers, business analyst and even for project manager to design and develop successful software development! 
-
 # Index
-- Customer Requirements
-  - User Roles and Permissions
-  - Application Modules
+- OneLine Framework
+  - Principles
+  - Architectures
+  - Project Layout 
+- Gathering Customer Requirements
+  - Defining User Roles and Permissions
+  - Gathering Application Modules / Customer Requirements
     - Collect Data Per Module
     - Access Roles
     - Business Logic / UI Logic by user roles
 - Database Design using SQL
   - Users Account Management
     - Public and Private
-    - Roles
+    - Roles & Groups
   - Application Tables Design
+    - Principles
+    - Nomenclature and Rules
 - Software Architecture Design
   - Back-end Development
-    - Database Design
+    - Database Context
     - API Structure
     - Repository Structure
     - Services Structure
     - Audit
-    - Session Management
+    - Authorization Management
     - HTTP Request and Response
   - Front-end Development
     - Single Page Application Architecture
     - Application State Management
     - Roles Management
     - Responsive Design
+    - Supporting multiple Devices
     - Multi language Management
-    - Mobile And Tablet/Desktop Management
     - UI/UX Best components for use of case
-    - Web Assembly
 
 # [Start](https://github.com/arivera12/OneLineGuideLine/wiki/Customer-Requirements)
