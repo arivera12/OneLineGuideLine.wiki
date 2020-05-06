@@ -5,7 +5,7 @@
 - What is OneLine goal and how this framework differs from the others frameworks?
 - Which are OneLine benefits and how this helps development?
 - Which languages or technologies are supported?
-- What is OneLine Road map?
+- What is OneLine road map?
 - How can I contribute to this project?
 
 - In summary.
@@ -112,21 +112,21 @@ Take not that OneLine may use open source libraries to achieve resolving tasks m
 ## Which are OneLine benefits and how this helps development?
 
 - Extreme fast, optimized and high level development
-- Reduces development errors margin to almost 0%
-- Increase developers productivity starting from 600% to 1200%
+- Reduces development bugs or errors margin to almost 0%.
+- Increase developers productivity starting from 600% to 1200%.
   - This approximate percents have been calculated based on my development experience based hard data management applications nature.
 - The development from scratch application real estimated time will be cut to from %67 to 84%.
   - This approximate percents have been calculated based on my development experience based hard data management applications nature.
-- Less coding to resolve general or specific software patterns
-- Less code is easier and less hard to maintain
+- Less coding to resolve general or specific software patterns.
+- Less code is easier and less hard to maintain.
 
 ## Which languages or technologies are supported?
 
-OneLine was originated developed on PHP but I left using PHP years ago.
+OneLine was originated developed on top of PHP but I left using PHP years ago for various reasons.
 
 OneLine is on top of c# using net standard.
 
-## What is OneLine Road map?
+## What is OneLine road map?
 
 Please follow this [link](https://github.com/arivera12/OneLine) for details.
  
