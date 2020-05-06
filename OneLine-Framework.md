@@ -77,19 +77,15 @@ This base classes principles can be reused on other types of applications (CLI, 
 
 ### Server side
 
-Everything is exchanged in JSON (Input and Output) or binary format (blobs).
+- Data is exchanged in JSON (Input and Output) and/or binary (blobs) formats.
+- Database transaction excluding search operation is auto audited.
+- Exception that may occur are recorded.
+- Search of record list is always paged.
+- Response from the server have a base API response structure.
+- Data list model is capable to download/upload on *.csv format.
+- _Redefined Repository/Service Design Pattern_ as **Database Context Extended Repository as a Service**
 
-Every database transaction excluding search operation is auto audited.
-
-Every exception that may occur is recorded.
-
-Every search of record list is always paged by default. 
-
-Every response from the server have a base API response structure.
-
-Every data model is capable to download/upload on *.csv format.
-
-Take note that a *.csv format file can be parsed and read by Excel or any like Excel software.  
+Take note that a *.csv format file are lightweight and can be parsed and read by Excel or any like Excel software.  
 
 ### Common/Shared
 
