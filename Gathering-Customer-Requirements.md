@@ -1,14 +1,16 @@
 ## This is the key part of the project, the customer requirements.
 
-* What are the customer requirements and how important is this?
-* Is there any form we can use to get the customer requirements?
-* What happens if I don't get all the customer requirements very detailed?
-* How are this requirements divided into work or tasks?
-* How to have a effective talking with non-technical customers.
-* Things that should be done.
-* Things that should not be done.
+- What are the customer requirements and how important is this?
+- Is there any form we can use to get the customer requirements?
+- What are or should be the key questions?
+- What happens if I don't get all the customer requirements very detailed?
+- How are this requirements divided into work or tasks?
+- How to have an effective talking with non-technical customers.
+- Things that should be done.
+- Things that should not be done.
 
 ## What are the customer requirements and how important is this?
+
 The customer requirements are the details of what your customer needs you to develop for him. 
 
 Getting the customer requirements we got to be very detailed in every aspect as much as possible. 
@@ -18,47 +20,72 @@ Why this is so important?
 Here are some reasons:
 
 Having every module of the application very detailed will help you:
-  * Have a more accurate design and mock up of the final application.
-  * Have a more accurate estimated development time.
-  * Have a better understanding between you and your customer how the application will look like and/or will work.
-  * Prevent development, design, code or functionalities refactoring (worst case scene and happens very often).
-  * Prevent misleading communication between you and your customer (even worst).
-  * Keep the accounts clear with every step in the development of the application with your customer. 
-  * Prevent you customer take advantage of your time and work.
+  - Have a more accurate design and mock up of the final application.
+  - Have a more accurate estimated development time.
+  - Have a better understanding between you and your customer how the application will look like and/or will work.
+  - Prevent development, design, code or functionalities refactoring (worst case scene and happens very often).
+  - Prevent misleading communication between you and your customer (even worst).
+  - Keep the clear communication with every step in the development of the application with your customer. 
+  - Prevent you customer take advantage of your time and work.
 
 Everything should be written in a requirements documents with all the modules and details and signed by your customer and this includes:
-* Before starting the development.
-* Before adding a new feature request.
-* Before making any deployment to production.
+- Before starting the development.
+- Before adding a new feature request.
+- Before making any deployment to production.
 
 No contract signed, don't do any work.
 
-If something is missing or forgotten by your customer it should be considered out of the scope of the initial requirements and estimated development time and should be charged as an extra requirement.
+If something is missing or forgotten by your customer it should be considered out of the scope of the initial requirements and estimated development time and should be charged as an extra requirement o change request.
 
 ## Is there any form we can use to get the customer requirements?
+
 At the moment there is no standard or generic form to get the customer requirements. 
 
 There are few guidelines over the internet but I will provide my own one based on my experience
 
 In some near future I have plans to develop one but not for now.
 
+## What are or should be the key questions?
+
 Even if there is no standard yet for getting the customer requirements there are few patterns you may find on every app development.
 
-Questions you can ask to your customer can be like this ones:
-* Any physical or digital forms?
-* Which are the form fields and their datatypes?
-* What should be displayed on tables and which actions should be available for every record?
-* How data is related or should be related?
-* Which are the roles that should be defined and used in the application?
-* Which roles is applied to which pages and/or have access to the action/s?
+Please take note that the following question needs to be translated to friendly questions to non technical user.
 
-If you are working on revamp of an existing application things may go more easier but be careful to not limit your self to just copy and paste the same functionalities of this old app. 
+Questions you can ask to your customer (technical) can be like this ones:
+
+- Which are the roles that should be defined and used in the application?
+- Which are the application modules
+  - Here you should collect all data fields per module. (Form fields and datatypes)
+   - UI/UX logic by user roles and permissions
+     - Hide or show content
+     - Hide or show actions
+     - Hide or show specific functionality
+       - What should be displayed on tables and which actions should be available for every record?
+         - Depending on user roles some action may be hidden or prevented of executing.
+   - Business logic/rules.
+     - By general logic or rule
+     - By user role
+     - By record state
+     - By user role and record state
+- Are there any physical or digital forms?
+  - This may help greatly but don't replicate the form exactly it just for modeling a design.
+- How data is related or should be related?
+  - Its important to understand how everything should be related.
+
+If you are working on revamp or migration of an existing application things may go more easier but be careful to not limit your self to just copy and paste the same functionalities of this old app. 
 
 There are always bad designs on every system and margins of improvements in terms of database entities relationships and user interface controllers/components.
 
+Of course, rewriting existing working stuff is not always the most properly way to workaround things.
+
+Think always in **Extending** the current system but not override what is already developed.
+
 If you see anything that can be improved talk with your customer about this improvements before starting the revamp process.
 
+Consider very carefully how much time consuming and risky of breaking changes may this change will add to your development, be very very careful with this.
+
 ## What happens if I don't get all the customer requirements very detailed?
+
 Not getting all the customer requirements very detailed can (don't want to say always cause every case is different) will lead on bad design in terms of entities relationship, API, UI/UX, etc.
 
 Best case is that your customer only missed one or two fields of an existing form and or table that needs to added to the form and table, that should not be big deal.
