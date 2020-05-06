@@ -1,8 +1,5 @@
-# Index
-- OneLine Framework
-  - Principles
-  - Architectures
-  - Project Layout 
+# Table of Content
+- [OneLine Framework](https://github.com/arivera12/OneLineGuideLine/wiki/OneLine-Framework)
 - Gathering Customer Requirements
   - Defining User Roles and Permissions
   - Gathering Application Modules / Customer Requirements
@@ -33,5 +30,3 @@
     - Supporting multiple Devices
     - Multi language Management
     - UI/UX Best components for use of case
-
-# [Start](https://github.com/arivera12/OneLineGuideLine/wiki/Customer-Requirements)
