@@ -108,7 +108,9 @@ Take not that OneLine may use open source libraries to achieve resolving tasks m
 - Extreme fast, optimized and high level development
 - Reduces development errors margin to almost 0%
 - Increase developers productivity starting from 600% to 1200%
-- The development real time from scratch will be cut to from %67 to 84%. 
+  - This approximate percents have been calculated based on my development experiences
+- The development from scratch application real estimated time will be cut to from %67 to 84%.
+  - This approximate percents have been calculated based on my development experiences
 - Less coding to resolve general or specific software patterns
 - Less code is easier and less hard to maintain
 
