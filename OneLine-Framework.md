@@ -77,6 +77,10 @@ This base classes principles can be reused on other types of applications (CLI, 
 
 Everything is exchanged in JSON (Input and Output) or binary format (blobs).
 
+Every database transaction excluding search operation is auto audited.
+
+Every exception that may occur is recorded.
+
 Every search of record list is always paged by default. 
 
 Every response from the server have a base API response structure.
