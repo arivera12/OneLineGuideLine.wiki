@@ -3,9 +3,11 @@
 - What is OneLine principles?
 - What is OneLine architecture?
 - What is OneLine goal and how this framework differs from the others frameworks?
-- Which are OneLine benefits and how this helps development.
-- Which languages or technologies are supported.
-- How can I contribute to this project or guideline.
+- Which are OneLine benefits and how this helps development?
+- Which languages or technologies are supported?
+- What is OneLine Road map?
+- How can I contribute to this project?
+
 - In summary.
 
 ## What is OneLine Framework?
@@ -107,7 +109,7 @@ All this actions should be classified as a general or particular case use.
 
 Take not that OneLine may use open source libraries to achieve resolving tasks more easier and faster.
 
-## Which are OneLine benefits and how this helps development.
+## Which are OneLine benefits and how this helps development?
 
 - Extreme fast, optimized and high level development
 - Reduces development errors margin to almost 0%
@@ -118,11 +120,27 @@ Take not that OneLine may use open source libraries to achieve resolving tasks m
 - Less coding to resolve general or specific software patterns
 - Less code is easier and less hard to maintain
 
-## Which languages or technologies are supported.
-## How can I contribute to this project or guideline.
+## Which languages or technologies are supported?
+
+OneLine was originated developed on PHP but I left using PHP years ago.
+
+OneLine is on top of c# using net standard.
+
+## What is OneLine Road map?
+
+Please follow this [link](https://github.com/arivera12/OneLine) for details.
+ 
+## How can I contribute to this project?
+
+Please follow this [link](https://github.com/arivera12/OneLine) for details.
 
 ## In summary
 
+- OneLine have principles, standards and definitions.
+- OneLine is a framework that tries to resolve real problems in a standardized redefined way.
+- OneLine will be adding new standards and definitions over time but maintaining the same principles.
+- OneLine should be used on brand new application development.
+  - On migrating existing application we will provide a guideline for this.
 - What is from or should stay on the server side stays in the server.
 - What is from or should stay on the client side stays in the client.
-- What should be common or shared on both sides is shared on both sides.
+- OneLine is recyclable, what should be common or shared on both sides is shared on both sides.
