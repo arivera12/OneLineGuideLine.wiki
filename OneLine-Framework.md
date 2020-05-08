@@ -24,10 +24,10 @@ OneLine follows the same principles that we already know
 - Divide and Conquer
 - Single Responsibility
 - Separation of Concerns
-- KISS
-- DRY
-- YAGNI
-- Clean Code
+- KISS (Keep It Simple, Stupid)
+- DRY (Don't Repeat Yourself)
+- YAGNI (You Aren't Gonna Need It)
+- DNA (Do Not Assume)
 
 Seems funny isn't? 
 
@@ -73,17 +73,18 @@ OneLine manages every component using base classes to manage forms and views.
 
 This base classes gives a high level of abstraction and resolve the basic patterns of a form or view.
 
-This base classes principles can be reused on other types of applications (CLI, tools, desktop, tablet, mobile) and even re-implemented or ported to other languages. 
+This base classes principles can be reused on other types of applications (CLI (command line interface), tools, desktop, tablet, mobile apps) and even re-implemented or ported to other languages. 
 
 ### Server side
 
 - Data is exchanged in JSON (Input and Output) and/or binary (blobs) formats.
-- Database transaction excluding search operation is auto audited.
+- Database transaction excluding search operation are auto audited.
 - Exception that may occur are recorded.
 - Search of record list is always paged.
 - Response from the server have a base API response structure.
-- Data list model is capable to download/upload on *.csv format.
-- _Redefined Repository/Service Design Pattern_ as **Database Context Extended Repository as a Service**
+- Data list model is capable to download/upload on *.csv format 
+  - Not sure of this but as far as I know .csv files format are the lightest weight format.
+- _Redefined Repository/Service Design Pattern_ as **Database Context Extended As Repository Service**
 
 Take note that a *.csv format file are lightweight and can be parsed and read by Excel or any like Excel software.  
 
@@ -103,7 +104,7 @@ Using generic interfaces and applying the appropriate implementations with actio
 
 All this actions should be classified as a general or particular case use.
 
-Take not that OneLine may use open source libraries to achieve resolving tasks more easier and faster.
+Take note that OneLine may use open source libraries to achieve resolving tasks more easier and faster.
 
 ## Which are OneLine benefits and how this helps development?
 
@@ -139,4 +140,4 @@ Please follow this [link](https://github.com/arivera12/OneLine) for details.
   - On migrating existing application we will provide a guideline for this.
 - What is from or should stay on the server side stays in the server.
 - What is from or should stay on the client side stays in the client.
-- OneLine is recyclable, what should be common or shared on both sides is shared on both sides.
+- OneLine is recyclable, what should be common or shared on both sides is already shared on both sides server and client.
