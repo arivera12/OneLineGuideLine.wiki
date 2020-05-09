@@ -98,11 +98,24 @@ This should be the heart of our application apart from the database transactions
 
 ## What is OneLine goal and how this framework differs from the others frameworks?
 
-OneLine tries to abstract the development efforts by simply going from general and specific applications behaviors.
+OneLine tries to abstract development efforts breaking common development patterns in a redefined way.
 
-Using generic interfaces and applying the appropriate implementations with actions/events handlers that can be listened to perform derived actions.
+### But how? 
 
-All this actions should be classified as a general or particular case use.
+Just by starting off from general and specific applications behaviors.
+
+### How this can be defined? 
+
+1. Defining generic interfaces/headers.
+2. Applying the appropriate implementations.
+3. Use actions and/or events callbacks between a task.
+4. Use actions before and/or after any specific task execution inside a task.
+
+### What are this action/events handlers?
+
+This is were we decide what action to perform Before, On, or After any Task.
+
+All actions and/or events should be classified as a general or particular case use.
 
 Take note that OneLine may use open source libraries to achieve resolving tasks more easier and faster.
 
@@ -111,11 +124,11 @@ Take note that OneLine may use open source libraries to achieve resolving tasks 
 - Extreme fast, optimized and high level development
 - Reduces development bugs or errors margin to almost 0%.
 - Increase developers productivity starting from 600% to 1200%.
-  - This approximate percents have been calculated based on my development experience based hard data management applications nature.
 - The development from scratch application real estimated time will be cut to from %67 to 84%.
-  - This approximate percents have been calculated based on my development experience based hard data management applications nature.
 - Less coding to resolve general or specific software patterns.
 - Less code is easier and less hard to maintain.
+
+Take note that this approximate percents have been calculated based on my development experience based hard data management applications nature and also comparing real scratch application development vs going on top of OneLine.
 
 ## Which languages or technologies are supported?
 
