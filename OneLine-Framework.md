@@ -104,16 +104,18 @@ OneLine tries to abstract development efforts breaking common development patter
 
 Just by starting off from general and specific applications behaviors.
 
-### How this can be defined? 
+### How this can be achieve? 
 
 1. Defining generic interfaces/headers.
 2. Applying the appropriate implementations.
 3. Use actions and/or events callbacks between a task.
 4. Use actions before and/or after any specific task execution inside a task.
 
-### What are this action/events handlers?
+### What are this action and/or events?
 
-This is were we decide what action to perform Before, On, or After any Task.
+This action and/or events are just callbacks that can be listened to perform derived actions or Tasks.
+ 
+This is were we decide what actions and/or Tasks to perform Before, On, or After any Task.
 
 All actions and/or events should be classified as a general or particular case use.
 
