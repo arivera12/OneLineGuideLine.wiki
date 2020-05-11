@@ -121,6 +121,10 @@ All actions and/or events should be classified as a general or particular case u
 
 Take note that OneLine may use open source libraries to achieve resolving tasks more easier and faster.
 
+### What is the key?
+
+The keys are callbacks and overridable methods/functions.
+
 ## Which are OneLine benefits and how this helps development?
 
 - Extreme fast, optimized and high level development
@@ -134,7 +138,7 @@ Take note that this approximate percents have been calculated based on my develo
 
 ## Which languages or technologies are supported?
 
-OneLine was originated developed on top of PHP but I left using PHP years ago for various reasons.
+OneLine was originated developed on 2014 on top of PHP but I left using PHP years ago for various reasons.
 
 OneLine is on top of c# using net standard.
 
