@@ -129,8 +129,8 @@ The key are callbacks and overridable methods/functions.
 
 - Extreme fast, optimized and high level development
 - Reduces development bugs or errors margin to almost 0%.
-- Increase developers productivity starting from 600% to 1200%.
-- The development from scratch application real estimated time will be cut to from %67 to 84%.
+- Increase developers productivity starting from 500% to 1200%.
+- The development from scratch application real estimated time will be cut to from %62 to 84%.
 - Less coding to resolve general or specific software patterns.
 - Less code is easier and less hard to maintain.
 
