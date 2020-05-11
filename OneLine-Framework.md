@@ -123,7 +123,7 @@ Take note that OneLine may use open source libraries to achieve resolving tasks 
 
 ### What is the key?
 
-The keys are callbacks and overridable methods/functions.
+The key are callbacks and overridable methods/functions.
 
 ## Which are OneLine benefits and how this helps development?
 
