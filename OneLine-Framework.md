@@ -110,6 +110,7 @@ Just by starting off from general and specific applications behaviors.
 2. Applying the appropriate implementations.
 3. Use actions and/or events callbacks between a task.
 4. Use actions before and/or after any specific task execution inside a task.
+5. Everything should be overridable.
 
 ### What are this action and/or events?
 
