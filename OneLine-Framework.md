@@ -96,9 +96,9 @@ This is one of the biggest plus on any framework developed on top web assembly, 
 
 This should be the heart of our application apart from the database transactions.
 
-## What is OneLine goal and how this framework differs from the others frameworks?
+## How OneLine framework differs from the others frameworks?
 
-OneLine tries to abstract development efforts breaking common development patterns in a redefined way.
+OneLine tries to abstract development efforts breaking common development patterns in a redefined way. 
 
 ### But how? 
 
@@ -107,24 +107,14 @@ Just by starting off from general and specific applications behaviors.
 ### How this can be achieve? 
 
 1. Defining generic interfaces/headers.
-2. Applying the appropriate implementations.
-3. Use actions and/or events callbacks between a task.
-4. Use actions before and/or after any specific task execution inside a task.
-5. Everything should be overridable.
+2. Defining and using actions before and after any task.
+3. Applying the appropriate implementations.
 
-### What are this action and/or events?
+### What are this actions and/or events?
 
-This action and/or events are just callbacks that can be listened to perform derived actions or Tasks.
- 
-This is were we decide what actions and/or Tasks to perform Before, On, or After any Task.
-
-All actions and/or events should be classified as a general or particular case use.
+This is were we decide what actions and/or sub tasks perform before or after any task.
 
 Take note that OneLine may use open source libraries to achieve resolving tasks more easier and faster.
-
-### What is the key?
-
-The key are callbacks and overridable methods/functions.
 
 ## Which are OneLine benefits and how this helps development?
 
