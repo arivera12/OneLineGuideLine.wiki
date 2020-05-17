@@ -21,8 +21,9 @@ For more info or details follow this link [Code Convetions](https://docs.microso
   - Examples, _We are working in a **Customer** table context_:
     - **Please do** -> **CustomerName** (This is over descriptive as it should be).
     - Please don't do -> CustName (Cust WHAT?!), Name (Name WHAT?!).
-- _On column primary key declaration use the table name in singular with the suffix Id_, example:
-      - **CustomerId**
+- _On column primary key declaration use the table name in singular with the suffix Id_. 
+  - Example:
+    - **CustomerId**
 
 - Database names may or should be singular (Database may hold our application/service name).
 
