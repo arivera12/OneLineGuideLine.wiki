@@ -1,0 +1,44 @@
+## From Code Context
+  
+- Always use full explicit and specific contextual word names on declarations on any type.
+  - Examples, _We are working in a **Customer** entity model context_:
+    - **Please do** -> **CustomerName** (This is over descriptive as it should be)
+    - Please don't do -> CustName (Cust WHAT?!), Name (Name WHAT?!)
+- Always use Pascal case on namespaces, classes, interfaces and on public and or inherited methods and/or properties.
+  - Examples:
+    - **AwesomeNameSpaceName**{ }
+    - **AwesomeClassName**{ }
+    - **IAwesomeInterface** { }
+    - **AwesomeMethod**() { }
+    - **AwesomeProperty**{ }
+ 
+For more info or details follow this link [Code Convetions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
+
+### From Database Context
+
+- Always use full explicit and specific contextual word names on declarations of database name, table names and table columns.
+  - Examples, _We are working in a **Customer** table context_:
+    - **Please do** -> **CustomerName** (This is over descriptive as it should be).
+    - Please don't do -> CustName (Cust WHAT?!), Name (Name WHAT?!).
+    - _On column primary key declaration use the table name in singular with the suffix Id_, example:
+      - **CustomerId**
+- Database names may or should be singular (Database may hold our application/service name).
+- Table names should be plural.
+  - **Please do** -> **Customers**.
+  - Please don't do -> Customer, Cust, Custs, etc.
+- Column names should be singular.
+- _Apply all foreign keys and constraints to all tables_
+- _Use varchar type for primary key base columns_
+- Don't use integer base columns as primary key and even less use auto increment.
+- **You can or may exclude the users account table from all relations**, why?
+  - _It's not practical for every table created that has a reference to the Users in system alter the UsersAccounts table._
+  - UsersAccounts table may be separated from the current working database.
+  - On a single sign on application you may never have a UsersAccounts table.
+  - User info should exists in the context of the application session we just need to chain down the UserId.
+- Foreign keys column reference names should be the same as our parent table primary key.
+  - **Please do** -> **CustomerId** on table that hold a reference.
+  - Please don't do -> CustomerIdFk, CustomerIdReference, etc.
+
+### From Web Server Context
+
+### From Client Side Context
