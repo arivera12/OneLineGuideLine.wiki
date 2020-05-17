@@ -110,9 +110,11 @@ Just by starting off from general and specific applications behaviors.
 2. Defining and using actions before and after any task.
 3. Applying the appropriate implementations.
 
-### What are this actions?
+### What are these actions?
 
 These actions are just methods were we decide what sub actions and/or sub tasks perform before or after any task.
+
+These actions and tasks should be chained between them.
 
 Take note that OneLine may use open source libraries to achieve resolving tasks more easier and faster.
 
