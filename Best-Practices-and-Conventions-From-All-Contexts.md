@@ -38,7 +38,7 @@ For more info or details follow this link [Code Convetions](https://docs.microso
 - _Use varchar type for primary key base columns_
 
 - _Don't use integer base columns as primary key and even less use auto increment **unless**_:
-  - Is a table reference for managing states or status. 
+  - Is a table reference for managing states, status, codes, etc. 
   - You will use an enum for this in your code model.
 
 - **You can or may exclude the users account table from all relations**, why?
