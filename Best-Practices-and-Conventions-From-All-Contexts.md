@@ -41,6 +41,11 @@ For more info or details follow this link [Code Convetions](https://docs.microso
   - Is a table reference for managing states, status, codes, etc. 
   - You will use an enum for this in your code model.
 
+- _Never do 1-1 foreign key relationships:_:
+  - It's better to apply the condition yourself. 
+  - If you api requirements changes to multiple your design will break.
+  - If api requirements changes from 1-1 to 1-n then you will just need to comment the condition you made to be 1-1 (cake!).
+
 - **You can or may exclude the users account table from all relations**, why?
   - _It's not practical for every table created that has a reference to the Users in system alter the UsersAccounts table._
   - UsersAccounts table may be separated from the current working database.
