@@ -37,6 +37,8 @@ For more info or details follow this link [Code Convetions](https://docs.microso
 
 - _Use varchar type for primary key base columns_
 
+- Use 2^N for specifying characters max length, example: 1,2,4,8,16,32,64,128,256,512,... if the length is not fixed.
+
 - _Don't use integer base columns as primary key and even less use auto increment **unless**_:
   - Is a table reference for managing states, status, codes, etc. 
   - You will use an enum for this in your code model.
