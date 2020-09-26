@@ -53,7 +53,7 @@ Now believe me, if you are developing without any principles/standards/definitio
 
 It took 10 years to realize than I were developing the wrong way since I started.
 
-There are even developers that never realize this.
+There are even developers that never realize this in their entire career.
 
 ## What is OneLine architecture?
 
