@@ -35,7 +35,7 @@ For more info or details follow this link [Code Convetions](https://docs.microso
 
 - _Apply all foreign keys and constraints to all tables_
 
-- _Use varchar type for primary key base columns_
+- _Use nvarchar or varchar (depending on sql engine) type for primary key base columns_
 
 - Use 2^N for specifying characters max length, example: 1,2,4,8,16,32,64,128,256,512,... if the length is not fixed.
 
