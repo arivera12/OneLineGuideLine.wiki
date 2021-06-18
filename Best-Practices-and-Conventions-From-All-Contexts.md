@@ -61,10 +61,10 @@ For more info or details follow this link [Code Convetions](https://docs.microso
 - **All tables should hold this columns declarations:**
   - **CreatedBy** - The user that created the record.
   - **Created or CreatedOn** - The datetime of the record creation.
-  - **LastModifiedBy or ModifiedBy** - The last user that modified the record.
-  - **LastModified or ModifiedOn** - The datetime of the record last modification.
-  - **RecordRevisions or Revisions** - The times the records have been modified.
-  - **IsDeleted** - Allows us to perform a soft delete or undelete to the record.
+  - **LastModifiedBy? or ModifiedBy?** - The last user that modified the record.
+  - **LastModified? or ModifiedOn?** - The datetime of the record last modification.
+  - **RecordRevisions? or Revisions?** - The times the records have been modified.
+  - **IsDeleted?** - Allows us to perform a soft delete or undelete to the record.
 
 ## From Web Server Context
 
