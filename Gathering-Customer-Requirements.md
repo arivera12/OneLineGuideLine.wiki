@@ -145,4 +145,13 @@ And sub tasks with specific specifications and details as needed.
 - Use friendly comparisons with real life things.
 
 ## Things that should be done.
+
+- Gather all requirements and specifications 
+- Write down with chronological and details breakdown
+- Get your customer approve and sign the software proposal
+
 ## Things that should not be done.
+
+- NEVER ASSUME ANYTHING. 
+- Start the project no signed contract or with question or doubts of any requirement. 
+- Not doing any task breakdown detailed.
