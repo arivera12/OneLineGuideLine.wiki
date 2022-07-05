@@ -1,6 +1,6 @@
-OneLine Tool and well OneLine Tool both gives you an abstraction of the basic workflow of any service like web api and cruds that consumes an api.
+OneLine and the OneLine Tool both gives you an abstraction of the basic workflow of any service like web api and cruds that consumes an api.
 
-The backend is a fully restful api using jwt as the authorization mechanism with support of JSON, csv and xml (xml is turned off by default).
+The backend is a dynamic and fully restful api using jwt as the authorization mechanism with support of JSON, csv and xml (xml is turned off by default).
 
 The frontend uses blazor which is a microsoft supported single page application arquitecture with support to native platform using the same web code.
 
