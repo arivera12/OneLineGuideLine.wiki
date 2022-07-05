@@ -81,7 +81,7 @@ For more info or details follow this link [Code Convetions](https://docs.microso
   - Administrative application uses tables and mostly high data volume management/exchange applications.
 - But if you think in a more simple manner tables not always are the best way to go.
 - You can have beautiful cards on your entire application and still work better than a table but user likes more tables on desktop devices.
-- Always think your data views on how its easier for the user in a x,y,z device:
+- Always think your data views on how its easier for the user in x, y ,z device:
   - OneLine tool do 5 data view for you:
     - Details view
     - Form view
