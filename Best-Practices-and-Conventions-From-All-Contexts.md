@@ -93,4 +93,5 @@ For more info or details follow this link [Code Convetions](https://docs.microso
     - Users gets confused and loses them self navigating the applications.
   - Top bar with links on desktop seems better for users and sidebar for mobile devices. 
   - Navigation should be accesible at all times.
--  OneLine tool provides a simple sidebar and top bar with the name/logo of the app and a button to open the sidebar, that's it, simple.
+- OneLine tool provides a simple sidebar and top bar with the name/logo of the app and a button to open the sidebar, that's it, simple.
+  - The navigation menu from OneLine Tool is totally hierarchical as well the entity CRUD operations withing parent and child relationship.
