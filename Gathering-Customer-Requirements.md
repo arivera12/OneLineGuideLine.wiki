@@ -125,8 +125,24 @@ Every requirements depending on how big it is, it may be divided in phases.
 
 Those phases in tasks with general or specific specifications and details.
 
-And sub tasks with specific specifications and details.
+And sub tasks with specific specifications and details as needed.
 
 ## How to have a effective talking with non-technical customers?
+
+- Talk clear
+- Talk slowly
+- Talk patiently
+- Talk with trust
+- Don't talk loudly
+- Don't talk too much
+- Go straight to the point and focus it
+- Don't get off topic
+- Let your client speak and don't interrupt until:
+  - he repeats something to you
+    - Stop him when you reformulate a question that helps him express what he wants to say.
+- Use friendly keywords
+- Use friendly synonyms
+- Use friendly comparisons with real life things.
+
 ## Things that should be done.
 ## Things that should not be done.
