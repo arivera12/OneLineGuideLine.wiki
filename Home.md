@@ -12,6 +12,7 @@
     - [Users Account Management](https://github.com/arivera12/OneLineGuideLine/wiki/Users-Account-Management)
     - Audit
     - Authorization Management
+    - File Management
     - HTTP Request and Response
   - Front-end Development
     - Single Page Application Architecture
