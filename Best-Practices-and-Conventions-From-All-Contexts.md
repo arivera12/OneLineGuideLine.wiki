@@ -77,18 +77,20 @@ For more info or details follow this link [Code Convetions](https://docs.microso
 ## From Client Side Context
 - Always try to go on a mobile first approach but this is not applies for most cases.
   - Administrative application uses tables and mostly hard data management/exchange applications.
-- But if you think in a more simple manner tables not always are the best way to go
+- But if you think in a more simple manner tables not always are the best way to go.
 - You can have beautiful cards on your entire application and still work better than a table but user likes more tables on desktop devices.
-- Always think your data views on how its easier for the user in a x,y,z device
-  - OneLine tool do 5 data view for you
+- Always think your data views on how its easier for the user in a x,y,z device:
+  - OneLine tool do 5 data view for you:
     - Details view
     - Form view
     - Table view
     - List view
     - Cards view
-    - You just need to modify them and make it friendly to the users.
-    - The default behaviour of OneLine Tool is table view for desktop and list view for table and mobile devices.
-- Provide good and conscise user navigation in one place.
-  - Don't do top bar and sidebar together, users gets lost them self.
+      - You just need to modify them and make it friendly to the users.
+      - The default behaviour of OneLine Tool is table view for desktop and list view for table and mobile devices.
+- Provide good and concise user navigation in one place.
+  - Don't do top bar and sidebar together with lot of links.
+    - Top bar with links on desktop seems better for users and sidebar for mobile devices. 
+    - Users gets confused and loses them self navigating the applications.
   - Navigation should be accesible at all times.
 -  OneLine tool provides a simple sidebar and top bar with the name/logo of the app and a button to open the sidebar, that's it, simple.
