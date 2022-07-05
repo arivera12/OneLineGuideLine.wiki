@@ -5,10 +5,9 @@ The backend is a dynamic and fully restful api using jwt as the authorization me
 The frontend uses blazor which is a microsoft supported single page application arquitecture with support to native platform using the same web code.
 
 Your starting point will be:
-- Implement business and security rules to the backend and frontend.
+- Implement business, data, and security rules to the backend and frontend.
 - Implement device specific api if needed.
-- Implement data format if needed.
-- Implement user friendly data view layout and formatting if needed.
-- Fix translation that may have not be translated correctly or other translation is prefered.
-- Implement custom dashboards to users by their roles and/or permissions.
-- Reports and visuals.
+- Implement custom dashboards with reports and visual to users by their roles and/or permissions.
+- Customize data format if needed.
+- Customize or implement user friendly data view layout and formatting if needed.
+- Customize or fix translation that may have not be translated correctly or other translation is prefered.
