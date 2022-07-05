@@ -1,6 +1,6 @@
 ## From Code Context
   
-- Always use full explicit and specific contextual word names on declarations on any type.
+- Always use full explicit and specific contextual word names on declarations on any type and in english language.
   - Examples, _We are working in a **Customer** entity model context_:
     - **Please do** -> **CustomerName** (This is over descriptive as it should be)
     - Please don't do -> CustName (Cust WHAT?!), Name (Name WHAT?!)
@@ -35,13 +35,15 @@ For more info or details follow this link [Code Convetions](https://docs.microso
 
 - _Apply all foreign keys and constraints to all tables_
 
-- _Use nvarchar or varchar (depending on sql engine) type for primary key base columns_
+- Be wise on your primary key datatype, sql works faster with numeric identifiers but identifiers on sql ends if they reach the max value they can hold otherwise 
+  - _Use nvarchar or varchar (depending on sql engine) type for primary key base columns for a unexpected reach of the table records_
 
 - Use 2^N for specifying characters max length, example: 1,2,4,8,16,32,64,128,256,512,... if the length is not fixed.
 
 - _Don't use integer base columns as primary key and even less use auto increment **unless**_:
   - Is a table reference for managing states, status, codes, etc. 
   - You will use an enum for this in your code model.
+  - You understand it will not hit the max integer value and you will be monitoring reach limits to move the data to a another history storage.
 
 - _Never do 1-1 foreign key relationships:_:
   - It's better to apply the condition yourself. 
@@ -68,4 +70,25 @@ For more info or details follow this link [Code Convetions](https://docs.microso
 
 ## From Web Server Context
 
+- What resides in a entity or service should reside and live on the same entity or service.
+  - Don't do implementations of other entities or servicee inside another entity or service, this is a horrible painful approach.
+- Mix dependents entities operations in a scoped manner inside the parent entity calling the method of the child with the operation we should execute.
+
 ## From Client Side Context
+- Always try to go on a mobile first approach but this is not applies for most cases.
+  - Administrative application uses tables and mostly hard data management/exchange applications.
+- But if you think in a more simple manner tables not always are the best way to go
+- You can have beautiful cards on your entire application and still work better than a table but user likes more tables on desktop devices.
+- Always think your data views on how its easier for the user in a x,y,z device
+  - OneLine tool do 5 data view for you
+    - Details view
+    - Form view
+    - Table view
+    - List view
+    - Cards view
+    - You just need to modify them and make it friendly to the users.
+    - The default behaviour of OneLine Tool is table view for desktop and list view for table and mobile devices.
+- Provide good and conscise user navigation in one place.
+  - Don't do top bar and sidebar together, users gets lost them self.
+  - Navigation should be accesible at all times.
+-  OneLine tool provides a simple sidebar and top bar with the name/logo of the app and a button to open the sidebar, that's it, simple.
