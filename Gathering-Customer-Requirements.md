@@ -69,7 +69,7 @@ Questions you can ask to your customer (technical) can be like this ones:
      - By record state
      - By user role and record state
 - Are there any physical or digital forms?
-  - This may help greatly but don't replicate the form exactly it just for modeling a design.
+  - This may help greatly but don't replicate the form exactly it just for modeling a databse entity/entities design.
 - How data is related or should be related?
   - Its important to understand how everything should be related.
 
