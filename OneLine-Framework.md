@@ -138,7 +138,7 @@ OneLine is on top of c# using .net.
 
 ## What is OneLine road map?
 
-Please follow this [link](https://github.com/arivera12/OneLine) for details.
+Please follow this [link](https://github.com/arivera12/OneLine#roadmap) for details.
  
 ## How can I contribute to this project?
 
