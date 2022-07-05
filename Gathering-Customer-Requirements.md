@@ -111,7 +111,10 @@ Once you have your own reputation thing changes cause you can charge for this, b
 
 If you can still charge your customer for this, do it always! 
 
+WRITE DOWN EVERY DETAIL IN A SOFTWARE PROPOSAL AND SIGN IT WITH YOUR CUSTOMER, PROTECT YOURSELF, YOUR IMAGE AND YOUR WORK WITH THIS DOCUMENT.
+
 ## How are this requirements divided into work or tasks?
+
 This is a huge topic when can even make a huge book just regarding about this question.
 
 Even if we are talking about software development requirements, all projects no matter which type is we need requirements.
