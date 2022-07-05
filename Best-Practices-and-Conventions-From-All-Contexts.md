@@ -50,6 +50,8 @@ For more info or details follow this link [Code Convetions](https://docs.microso
   - If you api requirements changes to multiple your design will break.
   - If api requirements changes from 1-1 to 1-n then you will just need to comment the condition you made to be 1-1 (cake!).
 
+- Composite key entities are not supported and should not be used.
+
 - **You can or may exclude the users account table from all relations**, why?
   - _It's not practical for every table created that has a reference to the Users in system alter the UsersAccounts table._
   - UsersAccounts table may be separated from the current working database.
