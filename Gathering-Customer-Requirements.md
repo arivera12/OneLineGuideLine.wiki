@@ -31,6 +31,7 @@ Having every module of the application very detailed will help you:
 Everything should be written in a requirements documents with all the modules and details and signed by your customer and this includes:
 - Before starting the development.
 - Before adding a new feature request.
+- Before making a change of request.
 - Before making any deployment to production.
 
 No contract signed, don't do any work.
