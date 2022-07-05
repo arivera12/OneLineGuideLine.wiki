@@ -6,8 +6,9 @@ The frontend uses blazor which is a microsoft supported single page application 
 
 Your starting point will be:
 - Implement business, data, and security rules to the backend and frontend.
+- Implement custom dashboards with reports and/or visual to users by their roles and/or permissions.
 - Implement device specific api if needed.
-- Implement custom dashboards with reports and visual to users by their roles and/or permissions.
+- Implement third party integrations if needed (There are a few integrations already out of the box ready to use for you like smtp, twilio, cloud storage, etc).
 - Customize data format if needed.
 - Customize or implement user friendly data view layout and formatting if needed.
 - Customize or fix translation that may have not be translated correctly or other translation is prefered.
