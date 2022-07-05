@@ -90,7 +90,7 @@ For more info or details follow this link [Code Convetions](https://docs.microso
       - The default behaviour of OneLine Tool is table view for desktop and list view for table and mobile devices.
 - Provide good and concise user navigation in one place.
   - Don't do top bar and sidebar together with lot of links.
-    - Top bar with links on desktop seems better for users and sidebar for mobile devices. 
     - Users gets confused and loses them self navigating the applications.
+  - Top bar with links on desktop seems better for users and sidebar for mobile devices. 
   - Navigation should be accesible at all times.
 -  OneLine tool provides a simple sidebar and top bar with the name/logo of the app and a button to open the sidebar, that's it, simple.
