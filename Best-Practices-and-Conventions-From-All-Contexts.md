@@ -62,7 +62,7 @@ For more info or details follow this link [Code Convetions](https://docs.microso
   - **Please do** -> **CustomerId** on table that hold a reference.
   - Please don't do -> CustomerIdFk, CustomerIdReference, etc.
 
-- **All tables should hold this columns declarations:**
+- **All tables should hold this columns declarations since OneLineTool manage them for you out of the box:**
   - **CreatedBy** - The user that created the record.
   - **Created or CreatedOn** - The datetime of the record creation.
   - **LastModifiedBy? or ModifiedBy?** - The last user that modified the record.
