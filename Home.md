@@ -3,13 +3,13 @@
 - [Best Practices and Conventions From All Contexts](https://github.com/arivera12/OneLineGuideLine/wiki/Best-Practices-and-Conventions-From-All-Contexts)
 - [Gathering Customer Requirements](https://github.com/arivera12/OneLineGuideLine/wiki/Gathering-Customer-Requirements)
 - [Database Design using SQL](https://github.com/arivera12/OneLineGuideLine/wiki/Database-Design-using-SQL)
-- [Users Account Management](https://github.com/arivera12/OneLineGuideLine/wiki/Users-Account-Management)
 - [Software Architecture Design (OneLine Tool implementation and behaviors)](https://github.com/arivera12/OneLineGuideLine/wiki/Software-Architecture-Design-(OneLine-Tool-implementation-and-behaviors))
   - Back-end Development
     - Database Context
     - API Structure
     - Repository Structure
     - Services Structure
+    - [Users Account Management](https://github.com/arivera12/OneLineGuideLine/wiki/Users-Account-Management)
     - Audit
     - Authorization Management
     - HTTP Request and Response
