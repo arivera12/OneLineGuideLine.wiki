@@ -8,7 +8,22 @@ Your starting point will be:
 - Implement business, data, and security rules to the backend and frontend.
 - Implement custom dashboards with reports and/or visual to users by their roles and/or permissions.
 - Implement device specific api if needed.
-- Implement third party integrations if needed (There are a few integrations already out of the box ready to use for you like smtp, twilio, cloud storage, etc).
+- Implement third party integrations if needed
+  - There are a few integrations already out of the box ready to use for you like: 
+    - SMTP 
+      - SMTP credentials
+      - Sendgrid
+    - SMS 
+      - SMTP credentials
+      - Twilio
+    - Cloud Storage
+      - Microsoft Azure
+      - Amazon Web Services
+      - Google Cloud Platform
+      - Local Disk (Blobs, Messaging)
+      - Zip Archive (Blobs)
+      - In-Memory (Blobs, Messaging)
+      - FTP (Blobs)
 - Customize data format if needed.
 - Customize or implement user friendly data view layout and formatting if needed.
 - Customize or fix translation that may have not be translated correctly or other translation is prefered.
