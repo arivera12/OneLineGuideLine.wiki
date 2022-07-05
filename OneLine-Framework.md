@@ -69,19 +69,20 @@ Client side seems to be the most hard thing on the development on every project.
 
 But OneLine on top of [Blazor](https://www.google.com/search?q=blazor) which is a SPA framework seems to tackle this in a very nice, simple and easy way using componentization (component-based development) principles.
 
-OneLine manages every component using base classes to manage forms and views.
+OneLine combined with OneLine Tool manages every entity in different pre implemented components using base classes implementation to manage forms and views.
 
 This base classes gives a high level of abstraction and resolve the basic patterns of a form or view.
 
-This base classes principles can be reused on other types of applications (CLI (command line interface), tools, desktop, tablet, mobile apps) and even re-implemented or ported to other languages. 
+This base classes principles can be reused on other types of applications (CLI (command line interface), tools, desktop, tablet, mobile apps) and even re-implemented or ported to other languages when trying to do something similar to OneLine Tool. 
 
 ### Server side
 
-- Data is exchanged in JSON (Input and Output) and/or binary (blobs) formats.
+- Data is exchanged in JSON (Input and Output) (XML as well but is turned off by default) and/or binary (blobs) formats.
 - Database transaction excluding search operation are auto audited.
 - Exception that may occur are recorded.
 - Search of record list is always paged.
-- Response from the server have a base API response structure.
+- Requests are fully recorded for auditing purpose.
+- Responses from the server have a base API response structure and can be also record (turned off by default).
 - Data list model is capable to download/upload on *.csv format 
   - Not sure of this but as far as I know .csv files format are the lightest weight format.
 - _Redefined Repository/Service Design Pattern_ as **Database Context Extended As Repository Service**
@@ -92,9 +93,9 @@ Take note that a *.csv format file are lightweight and can be parsed and read by
 
 OneLine with the help of Blazor we can share our models, services, validations on client side and server side as well.
 
-This is one of the biggest plus on any framework developed on top web assembly, we can share everything.
+This is one of the biggest plus on any framework developed on top of blazor, we can share everything.
 
-This should be the heart of our application apart from the database transactions.
+This should be the heart of our application apart from the web api and the database transactions.
 
 ## How OneLine framework differs from the others frameworks?
 
@@ -102,7 +103,7 @@ OneLine tries to abstract development efforts breaking common development patter
 
 ### But how? 
 
-Just by starting off from general and specific applications behaviors.
+Just by starting off from general and specific applications behaviors like OneLine Tool does for you.
 
 ### How this can be achieve? 
 
@@ -127,13 +128,13 @@ Take note that OneLine may use open source libraries to achieve resolving tasks 
 - Less coding to resolve general or specific software patterns.
 - Less code is easier and less hard to maintain.
 
-Take note that this approximate percents have been calculated based on my development experience based hard data management applications nature and also comparing real scratch application development vs going on top of OneLine.
+Take note that this approximate percents have been calculated based on my development experience based hard data management applications nature and also comparing real scratch application development vs going on top of OneLine and OneLine Tool.
 
 ## Which languages or technologies are supported?
 
 OneLine was originated developed on 2014 on top of PHP but I left using PHP years ago for various reasons.
 
-OneLine is on top of c# using net standard.
+OneLine is on top of c# using .net.
 
 ## What is OneLine road map?
 
@@ -146,7 +147,7 @@ Please follow this [link](https://github.com/arivera12/OneLine) for details.
 ## In summary
 
 - OneLine have principles, standards and definitions.
-- OneLine is a framework that tries to resolve real problems in a standardized redefined way.
+- OneLin is a framework that tries to resolve real problems in a standardized redefined way.
 - OneLine will be adding new standards and definitions over time but maintaining the same principles.
 - OneLine should be used on brand new application development.
   - On migrating existing application we will provide a guideline for this.
