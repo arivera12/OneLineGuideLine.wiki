@@ -2,7 +2,7 @@
 - [OneLine Framework](https://github.com/arivera12/OneLineGuideLine/wiki/OneLine-Framework)
 - [Best Practices and Conventions From All Contexts](https://github.com/arivera12/OneLineGuideLine/wiki/Best-Practices-and-Conventions-From-All-Contexts)
 - [Gathering Customer Requirements](https://github.com/arivera12/OneLineGuideLine/wiki/Gathering-Customer-Requirements)
-- Database Design using SQL
+- [Database Design using SQL](https://github.com/arivera12/OneLineGuideLine/wiki/Database-Design-using-SQL)
   - Users Account Management
     - Public and Private
     - Roles & Groups
