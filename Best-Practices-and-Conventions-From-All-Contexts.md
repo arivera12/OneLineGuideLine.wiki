@@ -1,4 +1,4 @@
-## Best practices from Code Context
+## Best practices from code context
   
 - Always use full explicit and specific contextual word names on declarations on any type and in english language.
   - Examples, _We are working in a **Customer** entity model context_:
@@ -15,7 +15,7 @@
  
 For more info or details follow this link [Code Convetions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 
-## Best practices from Database design and context
+## Best practices from database design and context
 
 - Always use full explicit and specific contextual word names on declarations of database name, table names and table columns.
   - Examples, _We are working in a **Customer** table context_:
