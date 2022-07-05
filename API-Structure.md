@@ -1,4 +1,4 @@
-OneLine framework helps standardize the api with few models and services
+OneLine framework helps standardize the api with few models and services.
 
 OneLine Tool creates a fully working restful service with the basic api workflow separated in 3 main layers:
 
