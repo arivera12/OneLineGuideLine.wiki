@@ -3,12 +3,7 @@
 - [Best Practices and Conventions From All Contexts](https://github.com/arivera12/OneLineGuideLine/wiki/Best-Practices-and-Conventions-From-All-Contexts)
 - [Gathering Customer Requirements](https://github.com/arivera12/OneLineGuideLine/wiki/Gathering-Customer-Requirements)
 - [Database Design using SQL](https://github.com/arivera12/OneLineGuideLine/wiki/Database-Design-using-SQL)
-  - [Users Account Management](https://github.com/arivera12/OneLineGuideLine/wiki/Users-Account-Management)
-    - Public and Private
-    - Roles & Groups
-  - Application Tables Design
-    - Principles
-    - Nomenclature and Rules
+- [Users Account Management](https://github.com/arivera12/OneLineGuideLine/wiki/Users-Account-Management)
 - Software Architecture Design
   - Back-end Development
     - Database Context
