@@ -1,4 +1,4 @@
-## From Code Context
+## Best practices from Code Context
   
 - Always use full explicit and specific contextual word names on declarations on any type and in english language.
   - Examples, _We are working in a **Customer** entity model context_:
@@ -15,7 +15,7 @@
  
 For more info or details follow this link [Code Convetions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 
-## From Database Context
+## Best practices from Database design and context
 
 - Always use full explicit and specific contextual word names on declarations of database name, table names and table columns.
   - Examples, _We are working in a **Customer** table context_:
@@ -70,15 +70,15 @@ For more info or details follow this link [Code Convetions](https://docs.microso
   - **RecordRevisions? or Revisions?** - The times the records have been modified.
   - **IsDeleted?** - Allows us to perform a soft delete or undelete to the record.
 
-## From Web Server Context
+## Best practices from web server/api context
 
 - What resides in a entity or service should reside and live on the same entity or service.
   - Don't do implementations of other entities or servicee inside another entity or service, this is a horrible painful approach.
 - Mix dependents entities operations in a scoped manner inside the parent entity calling the method of the child with the operation we should execute.
 
-## From Client Side Context
+## Best practices from client side context
 - Always try to go on a mobile first approach but this is not applies for most cases.
-  - Administrative application uses tables and mostly hard data management/exchange applications.
+  - Administrative application uses tables and mostly high data volume management/exchange applications.
 - But if you think in a more simple manner tables not always are the best way to go.
 - You can have beautiful cards on your entire application and still work better than a table but user likes more tables on desktop devices.
 - Always think your data views on how its easier for the user in a x,y,z device:
