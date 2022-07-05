@@ -1,5 +1,5 @@
 # What we will be talking about
-- What is OneLine Framework?
+- What is OneLine framework?
 - What is OneLine principles?
 - What is OneLine architecture?
 - What is OneLine goal and how this framework differs from the others frameworks?
@@ -7,10 +7,9 @@
 - Which languages or technologies are supported?
 - What is OneLine road map?
 - How can I contribute to this project?
+- In summary
 
-- In summary.
-
-## What is OneLine Framework?
+## What is OneLine framework?
 
 OneLine is an abstraction standardized redefined framework.
 
@@ -147,7 +146,7 @@ Please follow this [link](https://github.com/arivera12/OneLine) for details.
 ## In summary
 
 - OneLine have principles, standards and definitions.
-- OneLin is a framework that tries to resolve real problems in a standardized redefined way.
+- OneLine is a framework that tries to resolve real problems in a standardized redefined way.
 - OneLine will be adding new standards and definitions over time but maintaining the same principles.
 - OneLine should be used on brand new application development.
   - On migrating existing application we will provide a guideline for this.
