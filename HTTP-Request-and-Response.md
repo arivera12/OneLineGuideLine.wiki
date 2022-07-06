@@ -1,4 +1,4 @@
-OneLine provides an interface and a model to what should be important as and api response.
+OneLine provides an interface and a model to what should be important as an api response.
 
 OneLine Tool out of the box provides an implementation with base class called `ApiResponse` for every server response.
 
