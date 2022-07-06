@@ -4,7 +4,7 @@
 - [Gathering Customer Requirements](https://github.com/arivera12/OneLineGuideLine/wiki/Gathering-Customer-Requirements)
 - [Database Design using SQL](https://github.com/arivera12/OneLineGuideLine/wiki/Database-Design-using-SQL)
 - [Software Architecture Design (OneLine Tool starting point)](https://github.com/arivera12/OneLineGuideLine/wiki/Software-Architecture-Design-(OneLine-Tool-starting-point))
-- Back-end Development
+- Backend Development
   - [API Structure](https://github.com/arivera12/OneLineGuideLine/wiki/API-Structure)
   - [Repository Structure](https://github.com/arivera12/OneLineGuideLine/wiki/Repository-Structure)
   - [Services Structure](https://github.com/arivera12/OneLineGuideLine/wiki/Services-Structure)
@@ -14,7 +14,7 @@
   - [Authorization Management](https://github.com/arivera12/OneLineGuideLine/wiki/Authorization-Management)
   - [File Management](https://github.com/arivera12/OneLineGuideLine/wiki/File-Management)
   - [HTTP Request and Response](https://github.com/arivera12/OneLineGuideLine/wiki/HTTP-Request-and-Response)
-- Front-end Development
+- Frontend Development
   - [Single Page Application Architecture (Blazor)](https://github.com/arivera12/OneLineGuideLine/wiki/Single-Page-Application-Architecture-(Blazor))
   - [CRUD and Views](https://github.com/arivera12/OneLineGuideLine/wiki/CRUD-and-Views)
   - [Layout and Responsive Design](https://github.com/arivera12/OneLineGuideLine/wiki/Layout-and-Responsive-Design)
