@@ -1,4 +1,4 @@
-OneLine provides and interface and a model to what should be important for audit trails.
+OneLine provides an interface and a model to what should be important for audit trails.
 
 OneLine Tool out of the box provides an implementation to audit entities for you and a page where you can query and make audition.
 
