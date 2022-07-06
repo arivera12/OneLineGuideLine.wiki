@@ -15,7 +15,7 @@
     - [File Management](https://github.com/arivera12/OneLineGuideLine/wiki/File-Management)
     - [HTTP Request and Response](https://github.com/arivera12/OneLineGuideLine/wiki/HTTP-Request-and-Response)
   - Front-end Development
-    - Single Page Application Architecture (Blazor)
+    - [Single Page Application Architecture (Blazor)](https://github.com/arivera12/OneLineGuideLine/wiki/Single-Page-Application-Architecture-(Blazor))
     - Application State Management
     - Responsive Design
     - Supporting multiple Devices
