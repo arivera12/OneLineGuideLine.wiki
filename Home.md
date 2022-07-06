@@ -13,7 +13,7 @@
     - [System Exception Logs](https://github.com/arivera12/OneLineGuideLine/wiki/System-Exception-Logs)
     - [Authorization Management](https://github.com/arivera12/OneLineGuideLine/wiki/Authorization-Management)
     - [File Management](https://github.com/arivera12/OneLineGuideLine/wiki/File-Management)
-    - HTTP Request and Response
+    - [HTTP Request and Response](https://github.com/arivera12/OneLineGuideLine/wiki/HTTP-Request-and-Response)
   - Front-end Development
     - Single Page Application Architecture
     - Application State Management
