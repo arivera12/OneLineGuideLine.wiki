@@ -10,5 +10,5 @@ The basic request and response workflow is entirely manage for you.
 
 You just need to add your business rules between the regular/basic workflow of any request and response from an api.
 
-Beautiful 😄!
+Beautiful! 😄
 
