@@ -4,6 +4,6 @@ OneLine Tool provides an implementation to audit entities for you and a page whe
 
 Everything is audited for default with the exception that the _**search methods audition is turned off by default**_.
 
-Inserting, updating or deleting an entity will be auto recorded entirely which provides a backup storage for al entities and also a mechanism to rollback any record at any time via an external service.
+Inserting, updating or deleting an entity will be auto recorded entirely which provides a backup storage for all entities and also a mechanism to rollback any record at any time via an external service or in a future feature.
 
 At this time OneLine Tool has no rollback feature for records but it's considered as a near update soon.
