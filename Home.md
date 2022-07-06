@@ -17,7 +17,7 @@
   - Front-end Development
     - [Single Page Application Architecture (Blazor)](https://github.com/arivera12/OneLineGuideLine/wiki/Single-Page-Application-Architecture-(Blazor))
     - [CRUD and Views](https://github.com/arivera12/OneLineGuideLine/wiki/CRUD-and-Views)
-    - Layout and Responsive Design
-    - Supporting multiple Devices
+    - [Layout and Responsive Design](https://github.com/arivera12/OneLineGuideLine/wiki/Layout-and-Responsive-Design)
+    - Supporting Multiple Devices and Platforms
     - Multi language Management
     - UI/UX Best components for use of case
