@@ -16,8 +16,8 @@
     - [HTTP Request and Response](https://github.com/arivera12/OneLineGuideLine/wiki/HTTP-Request-and-Response)
   - Front-end Development
     - [Single Page Application Architecture (Blazor)](https://github.com/arivera12/OneLineGuideLine/wiki/Single-Page-Application-Architecture-(Blazor))
-    - Application State Management
-    - Responsive Design
+    - [CRUD and Views](https://github.com/arivera12/OneLineGuideLine/wiki/CRUD-and-Views)
+    - Layout and Responsive Design
     - Supporting multiple Devices
     - Multi language Management
     - UI/UX Best components for use of case
