@@ -1,0 +1,1 @@
+OneLine provide a service which helps you have information of the current [device](http://fuget.org/packages/OneLine/3.1.0/lib/netstandard2.1/OneLine.dll/OneLine.Services/Device).
