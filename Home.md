@@ -10,7 +10,7 @@
     - [Services Structure](https://github.com/arivera12/OneLineGuideLine/wiki/Services-Structure)
     - [Users Account Management](https://github.com/arivera12/OneLineGuideLine/wiki/Users-Account-Management)
     - [Audit Trails](https://github.com/arivera12/OneLineGuideLine/wiki/Audit-Trails)
-    - System Exception Logs
+    - [System Exception Logs](https://github.com/arivera12/OneLineGuideLine/wiki/System-Exception-Logs)
     - Authorization Management
     - File Management
     - HTTP Request and Response
