@@ -1,6 +1,6 @@
 OneLine provides and interface and a model to what should be important for audit trails.
 
-OneLine Tool provides an implementation to audit entities for you and a page where you can query and make audition.
+OneLine Tool out of the box provides an implementation to audit entities for you and a page where you can query and make audition.
 
 Everything is audited for default with the exception that the _**search methods audition is turned off by default**_.
 
