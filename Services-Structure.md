@@ -7,14 +7,14 @@ The types of service found in the Oneline Tool that is being backed by OneLine a
 - Database Context service
 - Respositories services
 - Smtp service
-- Blob Storage service
+- Blob Storage service and integrations with:
   - Microsoft Azure
-    - Amazon Web Services
-    - Google Cloud Platform
-    - Local Disk (Blobs, Messaging)
-    - Zip Archive (Blobs)
-    - In-Memory (Blobs, Messaging)
-    - FTP (Blobs)
+  - Amazon Web Services
+  - Google Cloud Platform
+  - Local Disk (Blobs, Messaging)
+  - Zip Archive (Blobs)
+  - In-Memory (Blobs, Messaging)
+  - FTP (Blobs)
 - SignalR service
 - Third party integration services:
   - Twilio
