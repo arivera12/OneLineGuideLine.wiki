@@ -11,7 +11,7 @@
     - [Users Account Management](https://github.com/arivera12/OneLineGuideLine/wiki/Users-Account-Management)
     - [Audit Trails](https://github.com/arivera12/OneLineGuideLine/wiki/Audit-Trails)
     - [System Exception Logs](https://github.com/arivera12/OneLineGuideLine/wiki/System-Exception-Logs)
-    - Authorization Management
+    - [Authorization Management](https://github.com/arivera12/OneLineGuideLine/wiki/Authorization-Management)
     - File Management
     - HTTP Request and Response
   - Front-end Development
