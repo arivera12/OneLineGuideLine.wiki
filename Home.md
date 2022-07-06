@@ -19,5 +19,5 @@
     - [CRUD and Views](https://github.com/arivera12/OneLineGuideLine/wiki/CRUD-and-Views)
     - [Layout and Responsive Design](https://github.com/arivera12/OneLineGuideLine/wiki/Layout-and-Responsive-Design)
     - [Supporting Multiple Devices and Platforms](https://github.com/arivera12/OneLineGuideLine/wiki/Supporting-Multiple-Devices-and-Platforms)
-    - Multi language Management
+    - [Multi language Management](https://github.com/arivera12/OneLineGuideLine/wiki/Multi-language-Management)
     - UI/UX Best components for use of case
