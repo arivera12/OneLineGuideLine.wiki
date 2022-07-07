@@ -96,7 +96,7 @@ Take note that a *.csv format file are lightweight and can be parsed and read by
 
 OneLine with the help of Blazor we can share our models, services, validations on client side and server side as well.
 
-This is one of the biggest plus on any framework developed on top of blazor, we can share everything.
+This is one of the biggest plus of .net and on any framework developed on top of blazor, we can share everything.
 
 This should be the heart of our application apart from the web api and the database transactions.
 
