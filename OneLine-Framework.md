@@ -110,9 +110,14 @@ Just by starting off from general and specific applications behaviors like OneLi
 
 ### How this can be achieve? 
 
-1. Defining generic interfaces/headers.
-2. Defining and using actions before and after any task.
-3. Applying the appropriate implementations.
+- Defining generic interfaces/headers.
+- Defining and using actions before and after any task/action.
+  - Before Action
+  - Current Action
+  - After Action 
+- Applying the appropriate implementations.
+
+Take note that mostly every action as a before action and after action. 
 
 ### What are these actions?
 
@@ -122,9 +127,48 @@ These actions and tasks should be chained between them.
 
 Take note that OneLine may use open source libraries to achieve resolving tasks more easier and faster.
 
+Let's put a simple example to confirm my theory about _that mostly every action as a before action and after action_
+
+_**Client Side Example:**_
+
+When saving a record for example:
+
+- As Before Action we could:
+  - Validate the data.
+  - Prompt to confirm the action.
+  - Prompt to request more information.
+- As Current Action we simply save the record by calling the api.
+  - We save the response in memory at this step.
+- As After Action we could:
+  - Validate the response
+  - Take some action depending on the response result:
+    - If we received and OK we could.
+      - Navigate to somewhere else like a workflow.
+      - Show a success dialog and navigate after dismissing it.
+      - Show more info that needs to be provided.
+    - If we received a 401 response code we may navigate out of the current page and go to the login.
+    - If we received a 500 response code then display a friendly message to the user that the current service as an error or it's unavailable.
+
+_**Server Side Example:**_
+
+When saving a record for example:
+
+- As Before Action we could:
+  - Validate security rules.
+  - Validate the data rules.
+  - Check for any other prerequisites.
+- As Current Action we simply save the record in our database.
+  - We save the record in memory.
+- As After Action we could:
+  - Execute any type of transaction to other entities.
+  - Call or consume any other third party service/api.
+  - Send a notification message via push notification, email or text message.
+  - Update the current record state via SignalR push mechanism in real time.
+  - Return an empty or the current entity as a response to the client.
+
 ## Which are OneLine benefits and how this helps development?
 
-- Extreme fast, optimized and high level development
+- Extreme fast, optimized and high level development.
 - Reduces development bugs or errors margin to almost 0%.
 - Increase developers productivity starting from 500% to 1200%.
 - The development from scratch application real estimated time will be cut from 62% to 84%.
