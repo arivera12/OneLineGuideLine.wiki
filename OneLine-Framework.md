@@ -92,7 +92,7 @@ This base classes principles can be reused on other types of applications (CLI (
 
 Take note that a *.csv format file are lightweight and can be parsed and read by Excel or any like Excel software.  
 
-### Common/Shared
+### Base/Common/Shared
 
 OneLine with the help of Blazor we can share our models, services, validations on client side and server side as well.
 
