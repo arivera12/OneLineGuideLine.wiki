@@ -15,7 +15,7 @@ OneLine is an abstraction standardized redefined framework.
 
 ## What are OneLine principles?
 
-OneLine follows the same principles that we already know
+OneLine follows the same principles that we already know:
 
 - Abstraction
 - Inheritance
@@ -48,9 +48,9 @@ Never forget about this 3 things:
 
 This are the keywords to design and develop successful software.
 
-Now believe me, if you are developing without any principles/standards/definitions you are doing it wrong
+Now believe me, if you are developing without any principles/standards/definitions you are doing it wrong.
 
-It took 10 years to realize than I were developing the wrong way since I started.
+It took around 10 years to realize than I were developing the wrong way since I started.
 
 There are even developers that never realize this in their entire career.
 
@@ -60,7 +60,11 @@ Well this is a hard question to maintain this answer over time.
 
 Technology changes so drastically over the time that seems hard to be updated to what is new on development world.
 
-OneLine uses a Redefined way to work and develop on top on web API (Application Programming Interface) and SPA (Single Page Application) architectures.
+OneLine uses a Redefined way to work and develop on top on web API (Application Programming Interface) and SPA (Single Page Application) architectures applying:
+
+1. Principles
+2. Standards
+3. Definitions 
 
 ### Client Side
 
@@ -81,10 +85,10 @@ This base classes principles can be reused on other types of applications (CLI (
 - Exception that may occur are recorded.
 - Search of record list is always paged.
 - Requests are fully recorded for auditing purpose.
-- Responses from the server have a base API response structure and can be also record (turned off by default).
-- Data list model is capable to download/upload on *.csv format 
+- Responses from the server have a base API response structure and can be also record (recording search response are turned off by default).
+- Data list model is capable to download/upload on *.csv format.
   - Not sure of this but as far as I know .csv files format are the lightest weight format.
-- _Redefined Repository/Service Design Pattern_ as **Database Context Extended As Repository Service**
+- _Redefined Repository/Service Design Pattern_ as **Repository Service**
 
 Take note that a *.csv format file are lightweight and can be parsed and read by Excel or any like Excel software.  
 
