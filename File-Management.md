@@ -2,6 +2,14 @@ OneLine provides an interface and a model to what should be important for file m
 
 OneLine Tool out of the box provides a handler and an implementation to manage file/s.
 
+On your database design over an entity that needs to hold a file/s you just need to add a blob column and OneLine Tool will manage it for you.
+
+The current implementation saves a reference of the file in binary format and the file in the defined storage provider.
+
+The current implementation by default allows any file of 8 mb of any type for only one file but supports multi uploading with a single setting in the current implementation.
+
+No need to add extra child table to attach files multiple files for an entity.
+
 OneLine Tool takes cares of everything when managing files.
 
 Even if you replace the file with a new one the implementation takes care of deleting the old file and uploading the new one 
