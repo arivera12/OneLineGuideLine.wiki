@@ -1,4 +1,4 @@
-OneLine Tool provide a pre implementation of user identity with claims base approach and jwt security already setup for you.
+OneLine Tool provides a pre implementation of user identity with claims base approach and jwt security already setup for you.
 
 If you need to add more fields to the user you should then modify it yourself in the main entity or add it through a claim directly to the database.
 
