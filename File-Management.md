@@ -12,7 +12,7 @@ No need to add extra child table to attach files multiple files for an entity.
 
 OneLine Tool takes cares of everything when managing files.
 
-Even if you replace the file with a new one the implementation takes care of deleting the old file and uploading the new one 
+Even if you replace the file with a new one the implementation takes care of deleting the old file and uploading the new one.
 
 Also when deleting the record which manage a file/s, it takes care of the delete operation without requiring anything to do from your side.
 
