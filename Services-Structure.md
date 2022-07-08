@@ -16,6 +16,15 @@ The types of service found in the Oneline Tool that is being backed by OneLine a
   - In-Memory (Blobs, Messaging)
   - FTP (Blobs)
 - SignalR service
+- [ApplicationConfiguration](https://github.com/arivera12/OneLine/tree/master/Src/OneLine/Services/ApplicationConfiguration)
+- [ApplicationConfigurationSource](https://github.com/arivera12/OneLine/tree/master/Src/OneLine/Services/ApplicationConfigurationSource)
+- [ApplicationState](https://github.com/arivera12/OneLine/tree/master/Src/OneLine/Services/ApplicationState)
+- [Device](https://github.com/arivera12/OneLine/tree/master/Src/OneLine/Services/Device)
+- [DeviceStorage](https://github.com/arivera12/OneLine/tree/master/Src/OneLine/Services/DeviceStorage)
+- [Notification](https://github.com/arivera12/OneLine/tree/master/Src/OneLine/Services/Notification)
+- [ResourceManagerLocalizer](https://github.com/arivera12/OneLine/tree/master/Src/OneLine/Services/ResourceManagerLocalizer)
+- [SaveFile](https://github.com/arivera12/OneLine/tree/master/Src/OneLine/Services/SaveFile)
+- [SupportedCultures](https://github.com/arivera12/OneLine/tree/master/Src/OneLine/Services/SupportedCultures)
 - Third party integration services:
   - Twilio
   - Sendgrid
