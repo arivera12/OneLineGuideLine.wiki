@@ -173,7 +173,7 @@ When saving a record for example:
 - Increase developers productivity starting from 500% to 1200%.
 - The development from scratch application real estimated time will be cut from 62% to 84%.
 - Less coding to resolve general or specific software patterns.
-- Less code is easier and less hard to maintain.
+- Less code is easier to maintain.
 
 Take note that this approximate percents have been calculated based on my development experience based hard data management applications nature and also comparing real scratch application development vs going on top of OneLine and OneLine Tool.
 
