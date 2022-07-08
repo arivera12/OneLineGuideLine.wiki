@@ -153,5 +153,5 @@ And sub tasks with specific specifications and details as needed.
 ## Things that should not be done.
 
 - NEVER ASSUME ANYTHING. 
-- Start the project no signed contract or with question or doubts of any requirement. 
+- Start the project with no signed contract or with question or doubts of any requirement. 
 - Not doing any task breakdown detailed.
