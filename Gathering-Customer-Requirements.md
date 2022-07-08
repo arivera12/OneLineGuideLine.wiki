@@ -81,9 +81,11 @@ Of course, rewriting existing working stuff is not always the most properly way 
 
 Think always in **Extending** the current system but not override what is already developed.
 
-If you see anything that can be improved talk with your customer about this improvements before starting the revamp process.
+If you see anything that can be improved talk with your customer about this improvements before starting a revamp process.
 
 Consider very carefully how much time consuming and risky of breaking changes may this change will add to your development, be very very careful with this.
+
+There should be good very good reason and explanations for a revamp or migration of an app, lets say like the current app is on a out of dated technology, needs better performance, lots of broken things on the server or on UI/UX when using on smaller devices, browsers, etc. 
 
 ## What happens if I don't get all the customer requirements very detailed?
 
