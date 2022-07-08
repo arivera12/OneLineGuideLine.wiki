@@ -99,15 +99,13 @@ In my personal experience customers always forget details. ALWAYS! Even more if 
 
 Its very important that you gather all the requirements very detailed to prevent doing extra refactoring or redesign of the final product.
 
-Also don't let your customer take advantage of your work, know if it's intentionally or not. 
+Also don't let your customer take advantage of your work. 
 
-There are case when giving the extra mile is worth, but sometimes it doesn't. 
+There are case when giving the extra mile is worth, but sometimes it doesn't, and thats why you shoudl always charge for everything. 
 
-Even more if you are a freelancer who is starting to gain reputation you must give that extra mile.
+Even more if you are a freelancer who is starting to gain reputation you must give that extra mile JUST ONCE.
 
-Believe me most of the time is worth to give that extra missing feature to the customer.
-
-But don't let this happen very often cause it really sucks even if intentionally or not.
+Believe me most of the time is worth to give that extra missing feature to the customer JUST ONCE.
 
 Once you have your own reputation thing changes cause you can charge for this, but when working as a freelancer its a very hard topic to talk with your customer.
 
