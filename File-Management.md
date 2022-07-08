@@ -6,7 +6,7 @@ On your database design over an entity that needs to hold a file/s you just need
 
 The current implementation saves a reference of the file in binary format and the file in the defined storage provider.
 
-The current implementation by default allows any file of 8 mb of any type for only one file but supports multi uploading with a single setting in the current implementation.
+The current implementation by default allows any file of 8 mb of any type for only one file but supports multi uploading with a single setting in the current implementation inside the `FormFileRulesValidator`.
 
 No need to add extra child table to attach files multiple files for an entity.
 
