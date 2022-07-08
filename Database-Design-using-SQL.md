@@ -4,4 +4,4 @@ Every database design and entity should have his primary keys, foreign keys, con
 
 _**Is very important to follow the conventions on the link cause this process will help you also translate correctly all labels and texts in the OneLine Tool for you.**_
 
-If you write wrong, acronym or shorten words for column names this will lead to unexpected translations behavior.
+If you write wrong, acronym or shorten words for table or column names this will lead to unexpected translations behavior.
