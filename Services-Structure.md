@@ -1,4 +1,4 @@
-OneLine services structure has many different types of services and implementations are still being developed to provide easiness of use across differente platforms.
+OneLine services structure has many different types of services and implementations are still being developed to provide easiness of use across different platforms.
 
 The types of service found in the Oneline Tool that is being backed by OneLine are:
 
