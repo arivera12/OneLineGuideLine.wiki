@@ -81,7 +81,7 @@ For more info or details follow this link [Code Convetions](https://docs.microso
 - Always try to go on a responsive/mobile first approach but this does not applies for all major cases.
   - Administrative application uses tables and mostly high data volume management/exchange applications.
 - But if you think in a more simple manner tables are not always the best way to go.
-- You can have beautiful cards on your entire application and still work better than a table but user likes more tables on desktop devices.
+- You can have beautiful cards on your entire application and still work better than a table but user seems to spec and like more tables on desktop devices.
 - Always think your data views on how its easier for the user in x, y ,z device:
   - OneLine tool do 5 data view for you:
     - Details view
