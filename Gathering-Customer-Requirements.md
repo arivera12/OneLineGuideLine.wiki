@@ -115,7 +115,7 @@ WRITE DOWN EVERY DETAIL IN A SOFTWARE PROPOSAL AND SIGN IT WITH YOUR CUSTOMER, P
 
 ## How are this requirements divided into work or tasks?
 
-This is a huge topic when can even make a huge book just regarding about this question.
+This is a huge topic when can even make a huge article just regarding about this question.
 
 Even if we are talking about software development requirements, all projects no matter which type is we need requirements.
 
