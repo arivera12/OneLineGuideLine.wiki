@@ -73,7 +73,7 @@ Questions you can ask to your customer (technical) can be like this ones:
 - How data is related or should be related?
   - Its important to understand how everything should be related.
 
-If you are working on revamp or migration of an existing application things may go more easier but be careful to not limit your self to just copy and paste the same functionalities of this old app. 
+If you are working on revamp or migration of an existing application things may go more easier but be careful to not limit your self to just copy and paste the same functionalities of the old app. 
 
 There are always bad designs on every system and margins of improvements in terms of database entities relationships and user interface controllers/components.
 
