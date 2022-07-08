@@ -109,7 +109,7 @@ Believe me most of the time is worth to give that extra missing feature to the c
 
 Once you have your own reputation thing changes cause you can charge for this, but when working as a freelancer its a very hard topic to talk with your customer.
 
-If you can still charge your customer for this, do it always! 
+If you can still charge your customer for this, do it always as I do! 
 
 WRITE DOWN EVERY DETAIL IN A SOFTWARE PROPOSAL AND SIGN IT WITH YOUR CUSTOMER, PROTECT YOURSELF, YOUR IMAGE AND YOUR WORK WITH THIS DOCUMENT.
 
