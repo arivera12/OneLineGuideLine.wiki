@@ -54,7 +54,7 @@ Please take note that the following question needs to be translated to friendly 
 
 Questions you can ask to your customer (technical) can be like this ones:
 
-- Which are the roles that should be defined and used in the application?
+- Which are the roles/groups that should be defined and used in the application?
 - Which are the application modules
   - Here you should collect all data fields per module. (Form fields and datatypes)
    - UI/UX logic by user roles and permissions
