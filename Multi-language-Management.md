@@ -2,7 +2,7 @@ OneLine provides an interface and a model to what should be Resource Manager Loc
 
 OneLine Tool out of the box provides a handler and an implementation to manage language localization through the entire app useing the resoure file (.resx).
 
-OneLine Tool implementation also provides and interface to add or remove new laguage translations to be supported in you application.
+OneLine Tool implementation also provides and interface to add or remove new laguage translations to be supported in your application.
 
 OneLine Tool under the hood connects to a third party translation software to translate from an english source to any other supported languages as needed/required.
 
