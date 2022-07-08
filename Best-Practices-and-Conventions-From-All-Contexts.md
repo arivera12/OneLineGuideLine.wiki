@@ -7,11 +7,11 @@
 
 - Always use Pascal case on namespaces, classes, interfaces and on public and or inherited methods and/or properties.
   - Examples:
-    - **AwesomeNameSpaceName**{ }
-    - **AwesomeClassName**{ }
-    - **IAwesomeInterface** { }
-    - **AwesomeMethod**() { }
-    - **AwesomeProperty**{ }
+    - **AwesomeNameSpaceName**
+    - **AwesomeClassName**
+    - **IAwesomeInterface**
+    - **AwesomeMethod**
+    - **AwesomeProperty**
  
 For more info or details follow this link [Code Convetions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 
@@ -78,7 +78,7 @@ For more info or details follow this link [Code Convetions](https://docs.microso
 - Mix dependents entities operations in a scoped manner inside the parent entity calling the method of the child with the operation we should execute.
 
 ## Best practices from client side context
-- Always try to go on a mobile first approach but this is not applies for most cases.
+- Always try to go on a responsive/mobile first approach but this does not applies for all major cases.
   - Administrative application uses tables and mostly high data volume management/exchange applications.
 - But if you think in a more simple manner tables not always are the best way to go.
 - You can have beautiful cards on your entire application and still work better than a table but user likes more tables on desktop devices.
