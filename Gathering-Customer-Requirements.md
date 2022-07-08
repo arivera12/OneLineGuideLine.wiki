@@ -36,7 +36,7 @@ Everything should be written in a requirements documents with all the modules an
 
 No contract signed, don't do any work.
 
-If something is missing or forgotten by your customer it should be considered out of the scope of the initial requirements and estimated development time and should be charged as an extra requirement o change request.
+If something is missing or forgotten by your customer it should be considered out of the scope of the initial requirements and estimated development time and should be charged as an extra requirement or change request.
 
 ## Is there any form we can use to get the customer requirements?
 
