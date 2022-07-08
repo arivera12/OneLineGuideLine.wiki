@@ -89,7 +89,7 @@ There should be good very good reason and explanations for a revamp or migration
 
 ## What happens if I don't get all the customer requirements very detailed?
 
-Not getting all the customer requirements very detailed can (don't want to say always cause every case is different) will lead on bad design in terms of entities relationship, API, UI/UX, etc.
+Not getting all the customer requirements very detailed (don't want to say always cause every case is different) will lead on bad design in terms of entities relationship, API, UI/UX, etc.
 
 Best case is that your customer only missed one or two fields of an existing form and or table that needs to added to the form and table, that should not be big deal.
 
