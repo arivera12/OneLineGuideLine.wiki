@@ -146,9 +146,9 @@ And sub tasks with specific specifications and details as needed.
 
 ## Things that should be done.
 
-- Gather all requirements and specifications 
-- Write down with chronological and details breakdown
-- Get your customer approve and sign the software proposal
+- Gather all requirements and specifications.
+- Write down with chronological and details breakdown.
+- Get your customer approve and sign the software proposal.
 
 ## Things that should not be done.
 
