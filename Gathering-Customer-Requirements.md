@@ -42,7 +42,7 @@ If something is missing or forgotten by your customer it should be considered ou
 
 At the moment there is no standard or generic form to get the customer requirements. 
 
-There are few guidelines over the internet but I will provide my own one based on my experience
+There are few guidelines over the internet but I will provide my own one based on my experience.
 
 In some near future I have plans to develop one but not for now because I haven't had the time to do it.
 
