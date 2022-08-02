@@ -61,7 +61,7 @@ For more info or details follow this link [Code Convetions](https://docs.microso
 
 - Foreign keys column reference names should be the same as our parent table primary key.
   - **Please do** -> **CustomerId** on table that hold a reference.
-  - Please don't do -> CustomerIdFk, CustomerIdReference, etc.
+  - Please don't do -> CustomerIdFk, CustomerIdReference, etc (unless the table has a recursive reference).
 
 - **All tables should hold this columns declarations since OneLineTool manage them for you out of the box:**
   - **CreatedBy** - The user that created the record.
