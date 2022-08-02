@@ -179,7 +179,7 @@ Take note that this approximate percents have been calculated based on my develo
 
 ## Which languages or technologies are supported?
 
-OneLine was originated developed on 2014 on top of PHP but I left using PHP years ago for various reasons.
+OneLine was originated developed on 2013 on top of PHP but I left using PHP years ago for various reasons.
 
 OneLine is on top of c# using .net.
 
