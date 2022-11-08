@@ -13,7 +13,7 @@
     - **AwesomeMethod**
     - **AwesomeProperty**
  
-For more info or details follow this link [Code Convetions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
+For more info or details follow this link [Code Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 
 ## Best practices from database design and context
 
