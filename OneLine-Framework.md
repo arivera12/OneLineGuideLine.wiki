@@ -52,11 +52,11 @@ I said once:
 
 But why we are all still writing the same code over and over?
 
-This is because we are not applying any principles at all even if we are or trying  to follow one or many of them.
+This is because we are not applying any principles, standards and definitions at all even if we are or trying  to follow one or many of them.
 
 Thats why oneline exists.
 
-Oneline created his owns principles based on the ancestor principles "the programming principles".
+Oneline created his owns principles, standards and definitions based on the ancestor principles "the programming principles".
 
 Oneline has his own principles, standards and definitions on top of the programming principles which all together I call it "logical scheme".
 
