@@ -48,6 +48,24 @@ Never forget about this 3 things:
 
 This are the keywords to design and develop successful software.
 
+I said once:
+
+But why we are all still writing the same code over and over?
+
+This is because we are not applying any principles at all even if we are or trying  to follow one or many of them.
+
+Thats why oneline exists.
+
+Oneline created his owns principles based on the ancestor principles "the programming principles".
+
+Oneline has his own principles, standards and definitions on top of the programming principles which all together I call it "logical scheme".
+
+The logical scheme is the scheme which at its genesis was just an analyzer of database desing with focus in the key of "patterns of behavior".
+
+If you take a deep closer look to the software patterns of behavior we just need to solve 1 problem at the time, make it editable to provide any possible variation of it.
+
+End of the story.
+
 Now believe me, if you are developing without any principles/standards/definitions you are doing it wrong.
 
 It took around 10 years to realize than I were developing the wrong way since I started.
